@@ -1,0 +1,1 @@
+package com.guplin.repo; import org.springframework.data.jpa.repository.JpaRepository; import java.util.List; import com.guplin.model.DeliverySlot; import java.time.LocalDateTime; public interface DeliverySlotRepository extends JpaRepository<DeliverySlot, Long>{ List<DeliverySlot> findByPincodeAndStartAtAfterOrderByStartAt(String pincode, LocalDateTime after); }

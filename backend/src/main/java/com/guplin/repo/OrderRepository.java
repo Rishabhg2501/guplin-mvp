@@ -1,0 +1,1 @@
+package com.guplin.repo; import org.springframework.data.jpa.repository.JpaRepository; import java.util.List; import com.guplin.model.Order; public interface OrderRepository extends JpaRepository<Order, Long>{ List<Order> findByUserId(Long userId); }
